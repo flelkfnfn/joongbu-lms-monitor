@@ -24,8 +24,6 @@ jobs:
         env:
           CANVAS_TOKEN: ${{ secrets.CANVAS_TOKEN }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           TEST_NOTIFICATION: ${{ inputs.notify_test && '1' || '0' }}
         run: python3 cloud_monitor.py
       - name: Save hashes for the next comparison
