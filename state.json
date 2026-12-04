@@ -265,7 +265,12 @@
         "email": "sent"
       }
     },
-    "06c76733959ec7809c5b24a51275495d8e4a3e57017ccf4f7a08fb7336119ba5": {},
+    "06c76733959ec7809c5b24a51275495d8e4a3e57017ccf4f7a08fb7336119ba5": {
+      "7": {
+        "complete": true,
+        "discord": "1578487806190288957"
+      }
+    },
     "074173c9f3f631e300721cd97f9a62daa465a0b2c89656c68ea170ac7240afee": {},
     "0c2913c8b593d1a813bd5a796d728b3baec8d6371ab9f127768e551b483213f9": {
       "4": {
@@ -800,9 +805,19 @@
     },
     "66b0f799674470c6ade2934272f3e87753c9d388cee47c8de14c6b21729da0f3": {},
     "66e59626f03ef8a7482c7cb6989fbcf21eb132021e86421e6f49e5af5001420f": {},
-    "685664efb1dba82c00b63ce2c6a0d80e3fc20c19f3bddb9101e88bd8f456e362": {},
+    "685664efb1dba82c00b63ce2c6a0d80e3fc20c19f3bddb9101e88bd8f456e362": {
+      "7": {
+        "complete": true,
+        "discord": "1578487800884363425"
+      }
+    },
     "6866753f5735251dcc24b94edd4f825ef2d889a6d11a34a63c20bae6a84729fc": {},
-    "6ef066175410223b90b533e79a7d4808d43f847b36b432edd6cef68f9fe4199f": {},
+    "6ef066175410223b90b533e79a7d4808d43f847b36b432edd6cef68f9fe4199f": {
+      "7": {
+        "complete": true,
+        "discord": "1578487810443317360"
+      }
+    },
     "6f363cfe1ccdf1f8a22a371d24fdcbe0e5d40a90f31a8fa9ef84eb1d00ded27e": {
       "1": {
         "complete": true,
@@ -914,8 +929,18 @@
         "email": "sent"
       }
     },
-    "7a02239cbe4c2f649a6bfc8c14cfd50024b36757f2035ec4b6a2e768e9e34905": {},
-    "7aaa445fba1d066a87270a6352e4bd15b686985902214148207c996a3d2bcb6a": {},
+    "7a02239cbe4c2f649a6bfc8c14cfd50024b36757f2035ec4b6a2e768e9e34905": {
+      "7": {
+        "complete": true,
+        "discord": "1578487805066088662"
+      }
+    },
+    "7aaa445fba1d066a87270a6352e4bd15b686985902214148207c996a3d2bcb6a": {
+      "7": {
+        "complete": true,
+        "discord": "1578487804072169522"
+      }
+    },
     "7b909e22da3546ff56b5e4040c5ea4aff4c9e7b69a93ef8a9e9f6b131f05bb42": {
       "1": {
         "complete": true,
@@ -999,7 +1024,12 @@
         "email": "sent"
       }
     },
-    "818330775a7e52a0fde6bee14f9526ce5f9ea6e39efd2cd917325d6a6a09785a": {},
+    "818330775a7e52a0fde6bee14f9526ce5f9ea6e39efd2cd917325d6a6a09785a": {
+      "7": {
+        "complete": true,
+        "discord": "1578487814272843909"
+      }
+    },
     "8220ee9b016b297eb050712b74e05250228b42cfdeb6d6c14b238f0335fd67c3": {
       "1": {
         "complete": true,
@@ -1521,7 +1551,12 @@
         "email": "sent"
       }
     },
-    "c275f812e5d172d8e37eb80ac5d3a36bdf141e9df07f491698ff7d1c7160de40": {},
+    "c275f812e5d172d8e37eb80ac5d3a36bdf141e9df07f491698ff7d1c7160de40": {
+      "7": {
+        "complete": true,
+        "discord": "1578487808358613235"
+      }
+    },
     "c2fd11f123a5acab7362ee6eed0e85ee2c62937e54b40c19bf968ddd0a3791ca": {},
     "c78fa0f00bb82e4bd952ff169002381db57b6d2feb490fc3362f7f7465407171": {
       "1": {
@@ -1658,9 +1693,24 @@
     },
     "d493f52d555ecdcc82d492373656394aacd060618a10fe7924a578c5820c6ab8": {},
     "d723cc0d2586259d8a0c4aae43a6b84248608e965d8f8999a3907faf02e9a315": {},
-    "dbc84c3c92ca8314476478f7837d07464e5e1036a840d7086db5dbfde510e3cc": {},
-    "dda8384c9a568f1fb8c9cc29098d3108da65b64d4c7cfb1b9cd0f7509cfed7fd": {},
-    "de504efbd23e5e0e50a2719c8ba8a3306acb6e3b2d164d53096563cfed29c7be": {},
+    "dbc84c3c92ca8314476478f7837d07464e5e1036a840d7086db5dbfde510e3cc": {
+      "7": {
+        "complete": true,
+        "discord": "1578487812678754378"
+      }
+    },
+    "dda8384c9a568f1fb8c9cc29098d3108da65b64d4c7cfb1b9cd0f7509cfed7fd": {
+      "7": {
+        "complete": true,
+        "discord": "1578487809575096340"
+      }
+    },
+    "de504efbd23e5e0e50a2719c8ba8a3306acb6e3b2d164d53096563cfed29c7be": {
+      "7": {
+        "complete": true,
+        "discord": "1578487816751546408"
+      }
+    },
     "e01ef1d7127cc1a16f57110d436f366bbf7fbd36763a1e71380f46f57851d92d": {
       "1": {
         "complete": true,
@@ -1685,6 +1735,10 @@
     },
     "e37ecc2375d29f5136556c3f3ad571a57e871a0a295f7453251c9571b5a522bd": {},
     "e3ea8793c1f48e279307d65c98ac4411b5f84a6fc7704d2d740ffeec7d58aa0c": {
+      "2": {
+        "complete": true,
+        "discord": "1578487818429268039"
+      },
       "4": {
         "complete": true,
         "discord": "1577718594232651968",
@@ -1718,7 +1772,12 @@
         "email": "sent"
       }
     },
-    "e6ae41ff0148c9495e03088ae26af28ea95235d627fcb3f0e76a837ba32c4584": {},
+    "e6ae41ff0148c9495e03088ae26af28ea95235d627fcb3f0e76a837ba32c4584": {
+      "7": {
+        "complete": true,
+        "discord": "1578487807255777351"
+      }
+    },
     "e6c7a485633dadfbae271ca30ca2e960cfa35d4166edecfb4493f8f0aaba8667": {
       "1": {
         "complete": true,
@@ -1742,7 +1801,12 @@
       }
     },
     "e8629afd1a2ac51508e572e70354b544c00bbc8169a7ed59add0d0ba4c6e1a0f": {},
-    "eaaa2e967e861e9854076a35834e2849d60058105c4e0a285645b2e65259540a": {},
+    "eaaa2e967e861e9854076a35834e2849d60058105c4e0a285645b2e65259540a": {
+      "7": {
+        "complete": true,
+        "discord": "1578487811772780725"
+      }
+    },
     "eaf3e1a70eba3356df586ba62e04765257daecdc72c0e228e76270da670bcd00": {
       "1": {
         "complete": true,
@@ -1809,7 +1873,12 @@
         "email": "sent"
       }
     },
-    "ee1073ed03ab238bce2ff0d193e5afbf9b696bde86a51229800a5dfb02f05c97": {},
+    "ee1073ed03ab238bce2ff0d193e5afbf9b696bde86a51229800a5dfb02f05c97": {
+      "7": {
+        "complete": true,
+        "discord": "1578487815057051851"
+      }
+    },
     "ee174335865ba4a7a5107495608da1623541bcea262f76421dc67fa66a949437": {
       "1": {
         "complete": true,
