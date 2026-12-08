@@ -94,6 +94,7 @@
     "41998:announcement:115285": "6f3de84454921bbf9c2dc56d58211126869d2922e29100ad77e07e7af1de180b",
     "41998:announcement:115706": "5d6b5231717be8e05b932756e27f5d945863f98b0578f53f6b25f49fd086da9d",
     "41998:announcement:115817": "28976c94bcd651ce8e551b33728e9a44c7d9b82cc27c01af0d191d51bdf5a27b",
+    "41998:announcement:116160": "c6b218b324509f2cde7cd1e3ab195a46773c2f3428dee8bf7c4ff701d496590a",
     "41998:assignment:715483": "ed4387428c4b4846ca1c1ea030fdad6cd1cf8139036bf1bd0c22fcabcf723821",
     "41998:assignment:715485": "1b8363c86d7f6c3f1270e7a03215d6584e6937e2ae8783e8b004918629860395",
     "41998:assignment:717303": "8fb8325c4d4ce80e4316d7d5ee3cd2fcd58e4f2760a0100302bf4361f445f00c",
@@ -119,9 +120,9 @@
     "41998:assignment:729565": "99956954d365f22ed97bd7729413f2c151a204994d0c61af217b020657a15959",
     "41998:assignment:731935": "f73c9f67710d0a5a3c1a570f5e6b4cd3cce1e97cf5c6a52e4dfd18280903c644",
     "41998:assignment:733273": "e0f0c7968cc3bd4fb8ddb7232fe468b70d3e4bb09d14cc05b701983a02c97243",
-    "41998:assignment:734367": "9868bc8eac64d1ad2a15ea9668a2ada10b6be0a743434d40c387673332ff6672",
-    "41998:assignment:734368": "01a8f03853abd7136701a3da007cfb7e80661ba1a634bde65dbfb8c4ab6b4e2a",
-    "41998:assignment:734374": "77849b34cfe85faca5753a5fc11b09962807989dc065047ae546263e94974b1f",
+    "41998:assignment:734367": "0e529eecf27bd78c071102128ba428fd4633f7ab78324c69618059ea8e5a380f",
+    "41998:assignment:734368": "2f92269559488f2bc61caa9dee17f12fe1a2fc4cc832ce781959897afb160d28",
+    "41998:assignment:734374": "c22a692a096be92b39a3316ffef686b9317c70c5a7d65c917fcf30f0f610e77f",
     "41998:assignment:735380": "ecb7dc8405abaa476bd574837f672ec42584f582b1c1f88a4dbb66f1f4ff53ac",
     "43149:announcement:110718": "3da037c74bc5396867a40352763a2c45fd863c52485f114e61405d6217f7feed",
     "43149:announcement:111329": "e8dd08cc3ace0a12a9106885cd9021ff32739d67b5e74d5f39b61c0e692c5c84",
@@ -199,28 +200,6 @@
   },
   "last_check": "2026-09-06T13:38:44.898230+00:00",
   "reminders": {
-    "00c8281f4b3f51321e92f52d1eb863277eaec7629ee8380eca440a861afe5a2f": {
-      "1": {
-        "complete": true,
-        "discord": "1576328837396963349",
-        "email": "sent"
-      },
-      "2": {
-        "complete": true,
-        "discord": "1575964281328111847",
-        "email": "sent"
-      },
-      "4": {
-        "complete": true,
-        "discord": "1575294833105305815",
-        "email": "sent"
-      },
-      "7": {
-        "complete": true,
-        "discord": "1575157833832464454",
-        "email": "sent"
-      }
-    },
     "00cf4a06eeec9ed46c4e53221c128e788a96300f55e952212d21d3fe5e185867": {
       "1": {
         "complete": true,
@@ -286,6 +265,12 @@
         "complete": true,
         "discord": "1566695787927179394",
         "email": "sent"
+      }
+    },
+    "0ecda7517bcaa6ebcfac34c6018d6e6369f7d9c461095d3cf5bb49e4aff841de": {
+      "4": {
+        "complete": true,
+        "discord": "1579958812708704276"
       }
     },
     "12cb2e4fcd1c371b1245523b50819349e765ab838be10e62efa10fe3c0b2a2b9": {
@@ -500,6 +485,12 @@
         "complete": true,
         "discord": "1546158046278066176",
         "email": "sent"
+      }
+    },
+    "34787487cb66a3620c64fc5d7949d79b0ffbebfcc238c5d8809a4c36479afa5f": {
+      "4": {
+        "complete": true,
+        "discord": "1579958813795291176"
       }
     },
     "354a4c0d12f33a4dcfea6301922c0626af6e130f4b2f3121d8fafab6de445a6b": {
@@ -750,6 +741,10 @@
       }
     },
     "59cacbda6ee8275410e3afeb48dd7dc2ced2ef377fc0eda5a7198b0a0e5460d4": {
+      "2": {
+        "complete": true,
+        "discord": "1579958806040019114"
+      },
       "4": {
         "complete": true,
         "discord": "1579194547412664492"
@@ -1204,6 +1199,12 @@
         "email": "sent"
       }
     },
+    "991fcc72ecb7d5c535ce37174b1d32da6f2cbf0e1dc1be8b665553e35771c7e6": {
+      "4": {
+        "complete": true,
+        "discord": "1579958811341492285"
+      }
+    },
     "9c990e4ae6fa4c069f5417d03f374db6e902be5079001b1c6d631733fef94027": {
       "1": {
         "complete": true,
@@ -1368,28 +1369,6 @@
       "7": {
         "complete": true,
         "discord": "1555004406569771089",
-        "email": "sent"
-      }
-    },
-    "aa15c22f14fa2b6a38d98aca45b5095e708e59f56bc8be807cae998882bc026d": {
-      "1": {
-        "complete": true,
-        "discord": "1576328842589503678",
-        "email": "sent"
-      },
-      "2": {
-        "complete": true,
-        "discord": "1575964285778002103",
-        "email": "sent"
-      },
-      "4": {
-        "complete": true,
-        "discord": "1575294838142795887",
-        "email": "sent"
-      },
-      "7": {
-        "complete": true,
-        "discord": "1575157837133512734",
         "email": "sent"
       }
     },
@@ -1590,28 +1569,6 @@
       }
     },
     "c2fd11f123a5acab7362ee6eed0e85ee2c62937e54b40c19bf968ddd0a3791ca": {},
-    "c78fa0f00bb82e4bd952ff169002381db57b6d2feb490fc3362f7f7465407171": {
-      "1": {
-        "complete": true,
-        "discord": "1576328847224344668",
-        "email": "sent"
-      },
-      "2": {
-        "complete": true,
-        "discord": "1575964288869343233",
-        "email": "sent"
-      },
-      "4": {
-        "complete": true,
-        "discord": "1575294840571433025",
-        "email": "sent"
-      },
-      "7": {
-        "complete": true,
-        "discord": "1575157840060874823",
-        "email": "sent"
-      }
-    },
     "ca3f35aead98e3dda68cbfdf4c36039800f09b8d9c767cbbc771080099d70a31": {
       "1": {
         "complete": true,
