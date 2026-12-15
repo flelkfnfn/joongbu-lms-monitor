@@ -1,7 +1,5 @@
 name: Roblox presence alerts
 on:
-  schedule:
-    - cron: '2-57/5 * * * *'
   workflow_dispatch:
     inputs:
       test_notification:
